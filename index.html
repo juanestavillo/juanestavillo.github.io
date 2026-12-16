@@ -180,6 +180,13 @@
               <span class="block text-base font-semibold text-silver sm:text-lg" data-i18n="ptdeSub">Plan de Trabajo Docente para la Facultad de Psicología (UNMdP)</span>
             </h4>
 
+            <div class="mt-5 flex flex-wrap gap-3">
+              <button type="button" class="repo-badge demo-badge" data-demo-open="ptde-demo" aria-haspopup="dialog">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+                <span data-i18n="ptdeWatch">Ver demo (34 s)</span>
+              </button>
+            </div>
+
             <ul class="feature-list mt-6">
               <li data-i18n="ptde1"><strong>Desarrollo individual</strong>, del back-end al front-end.</li>
               <li data-i18n="ptde2"><strong>Flujo de aprobación</strong>: los docentes presentan planes, los alumnos los consultan y la Secretaría Académica los audita y aprueba.</li>
@@ -382,6 +389,17 @@
     </div>
     <video class="demo-video" src="./assets/demos/foodies-demo.webm" poster="./assets/demos/foodies-poster.png" controls muted playsinline preload="none" width="1280" height="720"></video>
     <p class="demo-caption" data-i18n="demoFoodiesCaption">Búsqueda por especialidad, reserva de una clienta y aceptación desde el panel del restaurante. Usa datos de prueba.</p>
+  </dialog>
+
+  <dialog id="ptde-demo" class="demo-dialog" aria-labelledby="ptde-demo-title">
+    <div class="demo-head">
+      <h5 id="ptde-demo-title" class="demo-title" data-i18n="demoPtdeTitle">PTDE en 34 segundos</h5>
+      <button type="button" class="demo-close" data-demo-close aria-label="Cerrar demo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <video class="demo-video" src="./assets/demos/ptde-demo.webm" poster="./assets/demos/ptde-poster.png" controls muted playsinline preload="none" width="1280" height="720"></video>
+    <p class="demo-caption" data-i18n="demoPtdeCaption">Un docente revisa su plan, la Secretaría Académica lo aprueba y un alumno lo consulta con el PDF generado. Usa datos inventados.</p>
   </dialog>
 
   <dialog id="tuki-demo" class="demo-dialog" aria-labelledby="tuki-demo-title">
