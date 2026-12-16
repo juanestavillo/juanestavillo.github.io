@@ -218,6 +218,72 @@
             </ul>
           </article>
 
+          <article class="glass-card group mt-6" data-reveal>
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-silver" data-i18n="tukiLabel">Proyecto real · Food truck en Mar del Plata</p>
+            <h4 class="mt-3 text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+              Tuki
+              <span class="block text-base font-semibold text-silver sm:text-lg" data-i18n="tukiSub">Pedidos por QR con pago online y caja en tiempo real</span>
+            </h4>
+
+            <div class="mt-5 flex flex-wrap gap-3">
+              <button type="button" class="repo-badge demo-badge" data-demo-open="tuki-demo" aria-haspopup="dialog">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+                <span data-i18n="tukiWatch">Ver demo (25 s)</span>
+              </button>
+            </div>
+
+            <ul class="feature-list mt-6">
+              <li data-i18n="tuki1"><strong>Pedido desde el celular</strong>: el cliente escanea un QR, arma su pedido y paga con Mercado Pago.</li>
+              <li data-i18n="tuki2"><strong>Caja en tiempo real</strong>: los pedidos pagos llegan al instante y el cliente sigue el estado en su pantalla.</li>
+              <li data-i18n="tuki3"><strong>Pagos confiables</strong>: el servidor calcula los precios y solo llegan a la caja los pedidos con el pago confirmado.</li>
+              <li data-i18n="tuki4"><strong>Datos protegidos</strong> con Row Level Security y límites contra pedidos abusivos.</li>
+              <li data-i18n="tuki5"><strong>Pensada para crecer</strong>: los datos ya están separados por carro para sumar más food trucks.</li>
+            </ul>
+
+            <ul class="mt-6 flex flex-wrap gap-2" aria-label="Tecnologías utilizadas">
+              <li class="pill">React 19</li>
+              <li class="pill">TypeScript</li>
+              <li class="pill">Vite</li>
+              <li class="pill">Tailwind CSS v4</li>
+              <li class="pill">Supabase</li>
+              <li class="pill">PostgreSQL</li>
+              <li class="pill">Mercado Pago</li>
+              <li class="pill">Vercel</li>
+            </ul>
+          </article>
+
+          <article class="glass-card group mt-6" data-reveal>
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-silver" data-i18n="clubLabel">Proyecto personal · Club de rugby</p>
+            <h4 class="mt-3 text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+              <span data-i18n="clubTitle">App del club</span>
+              <span class="block text-base font-semibold text-silver sm:text-lg" data-i18n="clubSub">Asistencias, tests físicos y estadísticas de partido para el plantel</span>
+            </h4>
+
+            <div class="mt-5 flex flex-wrap gap-3">
+              <button type="button" class="repo-badge demo-badge" data-demo-open="club-demo" aria-haspopup="dialog">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+                <span data-i18n="clubWatch">Ver demo (22 s)</span>
+              </button>
+            </div>
+
+            <ul class="feature-list mt-6">
+              <li data-i18n="club1"><strong>Competencia interna</strong>: rankings de asistencia, tests físicos y partidos.</li>
+              <li data-i18n="club2"><strong>Google Sheets como base de datos</strong>, para que el entrenador pueda seguir cargando a mano.</li>
+              <li data-i18n="club3"><strong>Modo entrenador con login de Google</strong>: jugadores, asistencia, importación del Excel del gimnasio y estadísticas con guardado automático.</li>
+              <li data-i18n="club4"><strong>PWA instalable</strong> desde un link, sin tiendas de apps, y desplegable con Docker.</li>
+            </ul>
+
+            <ul class="mt-6 flex flex-wrap gap-2" aria-label="Tecnologías utilizadas">
+              <li class="pill">Java 21</li>
+              <li class="pill">Spring Boot 4</li>
+              <li class="pill">React 19</li>
+              <li class="pill">TypeScript</li>
+              <li class="pill">Google Sheets API</li>
+              <li class="pill">PWA</li>
+              <li class="pill">Docker</li>
+            </ul>
+          </article>
+
           <a class="more-link mt-10" href="https://github.com/juanestavillo" target="_blank" rel="noreferrer noopener">
             <span data-i18n="more">Ver más proyectos en GitHub</span> <span aria-hidden="true">→</span>
           </a>
@@ -316,6 +382,28 @@
     </div>
     <video class="demo-video" src="./assets/demos/foodies-demo.webm" poster="./assets/demos/foodies-poster.png" controls muted playsinline preload="none" width="1280" height="720"></video>
     <p class="demo-caption" data-i18n="demoFoodiesCaption">Búsqueda por especialidad, reserva de una clienta y aceptación desde el panel del restaurante. Usa datos de prueba.</p>
+  </dialog>
+
+  <dialog id="tuki-demo" class="demo-dialog" aria-labelledby="tuki-demo-title">
+    <div class="demo-head">
+      <h5 id="tuki-demo-title" class="demo-title" data-i18n="demoTukiTitle">Tuki en 25 segundos</h5>
+      <button type="button" class="demo-close" data-demo-close aria-label="Cerrar demo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <video class="demo-video" src="./assets/demos/tuki-demo.webm" poster="./assets/demos/tuki-poster.png" controls muted playsinline preload="none" width="1280" height="720"></video>
+    <p class="demo-caption" data-i18n="demoTukiCaption">Una clienta pide desde el celular y paga; el pedido llega a la caja al instante y su pantalla se actualiza hasta que está listo. Usa un pago de prueba.</p>
+  </dialog>
+
+  <dialog id="club-demo" class="demo-dialog" aria-labelledby="club-demo-title">
+    <div class="demo-head">
+      <h5 id="club-demo-title" class="demo-title" data-i18n="demoClubTitle">La app del club en 22 segundos</h5>
+      <button type="button" class="demo-close" data-demo-close aria-label="Cerrar demo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <video class="demo-video" src="./assets/demos/club-demo.webm" poster="./assets/demos/club-poster.png" controls muted playsinline preload="none" width="1280" height="720"></video>
+    <p class="demo-caption" data-i18n="demoClubCaption">Un jugador entra con el código del club y ve su asistencia, su ficha física, los rankings y el detalle de un partido. Usa datos inventados.</p>
   </dialog>
 
   <script src="./assets/js/theme-kinetic.js" defer></script>
